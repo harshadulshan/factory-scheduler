@@ -1,0 +1,1467 @@
+{
+"instances_from": "JSPLIB (https://github.com/tamy0612/JSPLIB), commit eea2b60dd7e2f5c907ff7302662c61812eb7efdf",
+"bounds": {
+"taillard-2013": "E. Taillard, jobshop best_lb_up.txt (update 17.06.2013): https://mistic.iict-heig-vd.ch/taillard/problemes.dir/ordonnancement.dir/jobshop.dir/best_lb_up.txt",
+"jsplib-2014": "JSPLIB instances.json (2014)"
+},
+"instances": [
+{
+"name": "abz5",
+"jobs": 10,
+"machines": 10,
+"lb": 1234,
+"ub": 1234,
+"bounds_from": "jsplib-2014",
+"sha256": "bd8afe85d188fc3ae5c2be6a328d175a5eb4f020deab786931f18460a10849f4"
+},
+{
+"name": "abz6",
+"jobs": 10,
+"machines": 10,
+"lb": 943,
+"ub": 943,
+"bounds_from": "jsplib-2014",
+"sha256": "4e2970ed04f293fa1b47b06d4cf30c23b3704c08cc06b0c23a5c35163eb6afcf"
+},
+{
+"name": "abz7",
+"jobs": 20,
+"machines": 15,
+"lb": 656,
+"ub": 656,
+"bounds_from": "jsplib-2014",
+"sha256": "d505e23d798712c160a0dd1c9fb0e4a22d0c9fd12d2c97c6ad6880582e757531"
+},
+{
+"name": "abz8",
+"jobs": 20,
+"machines": 15,
+"lb": 645,
+"ub": 665,
+"bounds_from": "jsplib-2014",
+"sha256": "ad39a42c94ac17f81f7f0a29c2632a5add1271feeb05ccd297b2186f415bf3e7"
+},
+{
+"name": "abz9",
+"jobs": 20,
+"machines": 15,
+"lb": 661,
+"ub": 679,
+"bounds_from": "jsplib-2014",
+"sha256": "449d8eaae622aeb3afaee23deb49747a21c45b28cea18bdac778d4f054a2bcf2"
+},
+{
+"name": "ft06",
+"jobs": 6,
+"machines": 6,
+"lb": 55,
+"ub": 55,
+"bounds_from": "jsplib-2014",
+"sha256": "fee212360082ab31d7a6f375e352dad79973e17e70da40d14fcce5400a721a1c"
+},
+{
+"name": "ft10",
+"jobs": 10,
+"machines": 10,
+"lb": 930,
+"ub": 930,
+"bounds_from": "jsplib-2014",
+"sha256": "eff0a40841b2160661f64bfc94c77a3d02d3dcfdfab9c02bf39f7da1153891b7"
+},
+{
+"name": "ft20",
+"jobs": 20,
+"machines": 5,
+"lb": 1165,
+"ub": 1165,
+"bounds_from": "jsplib-2014",
+"sha256": "5702cbc10318b52ad728ee94ed6fb862387008246cebb5d9cf9661f41f3ca7a9"
+},
+{
+"name": "la01",
+"jobs": 10,
+"machines": 5,
+"lb": 666,
+"ub": 666,
+"bounds_from": "jsplib-2014",
+"sha256": "37a1de180c912680b8a6ea4c7c86f5e273c79b47ba55720c824b1fd93d3457bc"
+},
+{
+"name": "la02",
+"jobs": 10,
+"machines": 5,
+"lb": 655,
+"ub": 655,
+"bounds_from": "jsplib-2014",
+"sha256": "dc608b07a2ce9f3e1991532d219461733c40a9265579f2d5207f232dfd7c3080"
+},
+{
+"name": "la03",
+"jobs": 10,
+"machines": 5,
+"lb": 597,
+"ub": 597,
+"bounds_from": "jsplib-2014",
+"sha256": "80d0b6b1fd833ed52999ad3cc530730fe47c3ee5b6ed1639b3b20ba0b1141190"
+},
+{
+"name": "la04",
+"jobs": 10,
+"machines": 5,
+"lb": 590,
+"ub": 590,
+"bounds_from": "jsplib-2014",
+"sha256": "7e012cda44a4f546eeffa975eefb03ca84e759a1098d6afc79aeda56ef5976df"
+},
+{
+"name": "la05",
+"jobs": 10,
+"machines": 5,
+"lb": 593,
+"ub": 593,
+"bounds_from": "jsplib-2014",
+"sha256": "e5c6b7dd42a07743704f700985d7ab214649a67455305145e0acfbda63ab4695"
+},
+{
+"name": "la06",
+"jobs": 15,
+"machines": 5,
+"lb": 926,
+"ub": 926,
+"bounds_from": "jsplib-2014",
+"sha256": "5b717141d149fe65a1957c7c7637eb486e54ee52faf5a4487ae08bdcf4398c7b"
+},
+{
+"name": "la07",
+"jobs": 15,
+"machines": 5,
+"lb": 890,
+"ub": 890,
+"bounds_from": "jsplib-2014",
+"sha256": "38ccd5252f16aada8d4aa6d987e7d042282c538cc88aa7960f6072fb3b4cf39c"
+},
+{
+"name": "la08",
+"jobs": 15,
+"machines": 5,
+"lb": 863,
+"ub": 863,
+"bounds_from": "jsplib-2014",
+"sha256": "e3a7d29d328cdfa2d7b256f8f6b3d9e4934848b389c0437d5b029920dc3cff75"
+},
+{
+"name": "la09",
+"jobs": 15,
+"machines": 5,
+"lb": 951,
+"ub": 951,
+"bounds_from": "jsplib-2014",
+"sha256": "0c1730baa9e9480efff7d062d5af5758f056a5889326d877bc7d5b43d71a2cc4"
+},
+{
+"name": "la10",
+"jobs": 15,
+"machines": 5,
+"lb": 958,
+"ub": 958,
+"bounds_from": "jsplib-2014",
+"sha256": "52b5fb10389ca6f5aecc968354febf934ef13178df145eeccc1a200a73779de6"
+},
+{
+"name": "la11",
+"jobs": 20,
+"machines": 5,
+"lb": 1222,
+"ub": 1222,
+"bounds_from": "jsplib-2014",
+"sha256": "9cc1593347a2b69fc0936089b4442cd9702f81d8e833968177fe050f19a5c97f"
+},
+{
+"name": "la12",
+"jobs": 20,
+"machines": 5,
+"lb": 1039,
+"ub": 1039,
+"bounds_from": "jsplib-2014",
+"sha256": "09ee87443279a807d3967d877b72188a4749c25f1cb41c593b512ecea6532799"
+},
+{
+"name": "la13",
+"jobs": 20,
+"machines": 5,
+"lb": 1150,
+"ub": 1150,
+"bounds_from": "jsplib-2014",
+"sha256": "c1f9eb832d4b83d9d9360f2e50ba760568bfe763af2dbf7fd4de5db8da6e2f0d"
+},
+{
+"name": "la14",
+"jobs": 20,
+"machines": 5,
+"lb": 1292,
+"ub": 1292,
+"bounds_from": "jsplib-2014",
+"sha256": "53e7a9aa056953a6b85c875e43550c2a201f161d71b2fec1299468024b550e77"
+},
+{
+"name": "la15",
+"jobs": 20,
+"machines": 5,
+"lb": 1207,
+"ub": 1207,
+"bounds_from": "jsplib-2014",
+"sha256": "296fa0658d6bfe622576bda15ea92ed05374c135bc4152e2a3ede2161d690e3c"
+},
+{
+"name": "la16",
+"jobs": 10,
+"machines": 10,
+"lb": 945,
+"ub": 945,
+"bounds_from": "jsplib-2014",
+"sha256": "30b4c4ef875c9847ea29bd6c42a2ba58f7e7bda58c3d7736a6efd4df58669483"
+},
+{
+"name": "la17",
+"jobs": 10,
+"machines": 10,
+"lb": 784,
+"ub": 784,
+"bounds_from": "jsplib-2014",
+"sha256": "a7f95f12b59e4613b9c7153254cd4a51670c66ffcd1cbf0e39e8cbd57b68f891"
+},
+{
+"name": "la18",
+"jobs": 10,
+"machines": 10,
+"lb": 848,
+"ub": 848,
+"bounds_from": "jsplib-2014",
+"sha256": "9a76ed95d087eb8a219ed4ffdb6318f0e4ec898500452bbe2f61b1e1ba4f53e6"
+},
+{
+"name": "la19",
+"jobs": 10,
+"machines": 10,
+"lb": 842,
+"ub": 842,
+"bounds_from": "jsplib-2014",
+"sha256": "63c37ac8da8f9a2a5cd8df8033e947a50155b860426b9e1612223ab2dbe1648d"
+},
+{
+"name": "la20",
+"jobs": 10,
+"machines": 10,
+"lb": 902,
+"ub": 902,
+"bounds_from": "jsplib-2014",
+"sha256": "13bf9bf4668e7bff2dcc1caa095d9280a3607a1b4004d25514110192ffba18eb"
+},
+{
+"name": "la21",
+"jobs": 15,
+"machines": 10,
+"lb": 1046,
+"ub": 1046,
+"bounds_from": "jsplib-2014",
+"sha256": "28b9ed55089bb38b58d7d936c96f599ebd234a4952cd2d18437d64f2341a179a"
+},
+{
+"name": "la22",
+"jobs": 15,
+"machines": 10,
+"lb": 927,
+"ub": 927,
+"bounds_from": "jsplib-2014",
+"sha256": "ff7ea727ceb0d2563b64344d46bcb96d57c46611547154221975fbd8f55cd853"
+},
+{
+"name": "la23",
+"jobs": 15,
+"machines": 10,
+"lb": 1032,
+"ub": 1032,
+"bounds_from": "jsplib-2014",
+"sha256": "339cea1fc17840276b3ad0c0f04792aff069b2e777866cd9f38743b3ca5548fa"
+},
+{
+"name": "la24",
+"jobs": 15,
+"machines": 10,
+"lb": 935,
+"ub": 935,
+"bounds_from": "jsplib-2014",
+"sha256": "aa5987de71a1bb1ccf40bded273daab81a7062ab82c1dbb01a6902289c726137"
+},
+{
+"name": "la25",
+"jobs": 15,
+"machines": 10,
+"lb": 977,
+"ub": 977,
+"bounds_from": "jsplib-2014",
+"sha256": "3bd1a572abc68ba6d3d2cd777d0770cb7b3222af5693f5f75ecde0bb4cf7214d"
+},
+{
+"name": "la26",
+"jobs": 20,
+"machines": 10,
+"lb": 1218,
+"ub": 1218,
+"bounds_from": "jsplib-2014",
+"sha256": "71c06a72926fc88949d020d724ca234ae4a6221e6457f068e85010ff3a8ef592"
+},
+{
+"name": "la27",
+"jobs": 20,
+"machines": 10,
+"lb": 1235,
+"ub": 1235,
+"bounds_from": "jsplib-2014",
+"sha256": "1666c4a09bb0be1d6d861479f17ef8bae3e474bd7ad39a87386fa6873b9aae27"
+},
+{
+"name": "la28",
+"jobs": 20,
+"machines": 10,
+"lb": 1216,
+"ub": 1216,
+"bounds_from": "jsplib-2014",
+"sha256": "e596e912d515e02c2be02aebe21745194bf4415a1156db2ab4b67155df1dc800"
+},
+{
+"name": "la29",
+"jobs": 20,
+"machines": 10,
+"lb": 1152,
+"ub": 1152,
+"bounds_from": "jsplib-2014",
+"sha256": "1f6abb7689bb4f419bdf47812ccbc9749db1c02fc95bd2421bcd6988f5e80a82"
+},
+{
+"name": "la30",
+"jobs": 20,
+"machines": 10,
+"lb": 1355,
+"ub": 1355,
+"bounds_from": "jsplib-2014",
+"sha256": "acfa4668e9ea4041e8b569606ed81d1f2a45d6c5e05a3ef9bf6407b6bd7208ed"
+},
+{
+"name": "la31",
+"jobs": 30,
+"machines": 10,
+"lb": 1784,
+"ub": 1784,
+"bounds_from": "jsplib-2014",
+"sha256": "e5d8ab714f5ade645c21b004ebd8597f4221c467dee20825c9d48d971d3ce1cc"
+},
+{
+"name": "la32",
+"jobs": 30,
+"machines": 10,
+"lb": 1850,
+"ub": 1850,
+"bounds_from": "jsplib-2014",
+"sha256": "6e7c007d26028ab2effa3a76d038d824cfa1b4156cc2d5b418084466b606cbdb"
+},
+{
+"name": "la33",
+"jobs": 30,
+"machines": 10,
+"lb": 1719,
+"ub": 1719,
+"bounds_from": "jsplib-2014",
+"sha256": "9fd53dc7b4402a9bd026a74e750d0f4abdeac80a8040109baccac364a93a6b68"
+},
+{
+"name": "la34",
+"jobs": 30,
+"machines": 10,
+"lb": 1721,
+"ub": 1721,
+"bounds_from": "jsplib-2014",
+"sha256": "990c62b07b8697a52de34f6f059005b610a4a84905ca180bad582d48ed0c37aa"
+},
+{
+"name": "la35",
+"jobs": 30,
+"machines": 10,
+"lb": 1888,
+"ub": 1888,
+"bounds_from": "jsplib-2014",
+"sha256": "02887d4c5dc6255efe1b281ab05061996142c2c63bf0c2b7d2d760f3985088a4"
+},
+{
+"name": "la36",
+"jobs": 15,
+"machines": 15,
+"lb": 1268,
+"ub": 1268,
+"bounds_from": "jsplib-2014",
+"sha256": "3a92cd1f3eeba20c01da2958627049d5ab33d6d6c99381689627cc4cbb8a70b3"
+},
+{
+"name": "la37",
+"jobs": 15,
+"machines": 15,
+"lb": 1397,
+"ub": 1397,
+"bounds_from": "jsplib-2014",
+"sha256": "0401f0435b1fb1734dd668209adfc418b1c4ae756b985c1ac1c0f51cb42880d7"
+},
+{
+"name": "la38",
+"jobs": 15,
+"machines": 15,
+"lb": 1196,
+"ub": 1196,
+"bounds_from": "jsplib-2014",
+"sha256": "84468a8f9acc17d86d017a1844a685b66eb43d985fb0855e0afbf722358e2e3f"
+},
+{
+"name": "la39",
+"jobs": 15,
+"machines": 15,
+"lb": 1233,
+"ub": 1233,
+"bounds_from": "jsplib-2014",
+"sha256": "00d5de9ebafb6e4f18cd68f9baa94c803b390211693b0ed5d270a4baf53f01f9"
+},
+{
+"name": "la40",
+"jobs": 15,
+"machines": 15,
+"lb": 1222,
+"ub": 1222,
+"bounds_from": "jsplib-2014",
+"sha256": "3a7b0b1266cb42ee611275124ba2f68f2baf37b2a7d2074e7a9eb677247ae22b"
+},
+{
+"name": "orb01",
+"jobs": 10,
+"machines": 10,
+"lb": 1059,
+"ub": 1059,
+"bounds_from": "jsplib-2014",
+"sha256": "a8cdf6a752554df23a0da2eb4f408e2811e12ec3978647499142e268b3117340"
+},
+{
+"name": "orb02",
+"jobs": 10,
+"machines": 10,
+"lb": 888,
+"ub": 888,
+"bounds_from": "jsplib-2014",
+"sha256": "387d046eb6d935dc9e72c0f2ffc1fa3952c984360761189bf66288842fee3f60"
+},
+{
+"name": "orb03",
+"jobs": 10,
+"machines": 10,
+"lb": 1005,
+"ub": 1005,
+"bounds_from": "jsplib-2014",
+"sha256": "825a13cf078a4e899e0a46ea041a150a91235d5e1904102b9784f9476f1debb8"
+},
+{
+"name": "orb04",
+"jobs": 10,
+"machines": 10,
+"lb": 1005,
+"ub": 1005,
+"bounds_from": "jsplib-2014",
+"sha256": "de3cba2ce94c5eb93dceae9930f4e8d163f38d6884680c473d91872aab29344c"
+},
+{
+"name": "orb05",
+"jobs": 10,
+"machines": 10,
+"lb": 887,
+"ub": 887,
+"bounds_from": "jsplib-2014",
+"sha256": "2f525b9fcb087569dcc74b57ec86ec39bb4aa5ea2c3e93b480a8a764736235a4"
+},
+{
+"name": "orb06",
+"jobs": 10,
+"machines": 10,
+"lb": 1010,
+"ub": 1010,
+"bounds_from": "jsplib-2014",
+"sha256": "1b5c223ec622a0a0f1b64ed65af1dc937ed95d60faf014ad4193ed506ed78b18"
+},
+{
+"name": "orb07",
+"jobs": 10,
+"machines": 10,
+"lb": 397,
+"ub": 397,
+"bounds_from": "jsplib-2014",
+"sha256": "838a5e55fb4249d34ad050d1d83476a7cde76c2da03432c88e0769df19cac93c"
+},
+{
+"name": "orb08",
+"jobs": 10,
+"machines": 10,
+"lb": 899,
+"ub": 899,
+"bounds_from": "jsplib-2014",
+"sha256": "dd830328b698769eef9ddb13283c476094d54b6ce3dca02c23f4e495d88f1df0"
+},
+{
+"name": "orb09",
+"jobs": 10,
+"machines": 10,
+"lb": 934,
+"ub": 934,
+"bounds_from": "jsplib-2014",
+"sha256": "061de9c5c1c13bf271aabd94d5b5e2695a8e5c919fecebb5972679db7e7a605b"
+},
+{
+"name": "orb10",
+"jobs": 10,
+"machines": 10,
+"lb": 944,
+"ub": 944,
+"bounds_from": "jsplib-2014",
+"sha256": "ef297ca089876dd9ca92d0b217e00eb97453a2a74dd64f851351ea055eb49303"
+},
+{
+"name": "swv01",
+"jobs": 20,
+"machines": 10,
+"lb": 1407,
+"ub": 1407,
+"bounds_from": "jsplib-2014",
+"sha256": "1bacbe31b1b2469b61904624041107b1caa2ed66d5dec66600fb8020cec5a4d3"
+},
+{
+"name": "swv02",
+"jobs": 20,
+"machines": 10,
+"lb": 1475,
+"ub": 1475,
+"bounds_from": "jsplib-2014",
+"sha256": "6936f81ed08eaffbe29ef4d7267d1dac202d6d8513e5b02415f2648501e35f30"
+},
+{
+"name": "swv03",
+"jobs": 20,
+"machines": 10,
+"lb": 1369,
+"ub": 1398,
+"bounds_from": "jsplib-2014",
+"sha256": "e6cf1e86c079e5f57051fc1a3fb09547b364c2a7d66bfae5eb9a4e850459c560"
+},
+{
+"name": "swv04",
+"jobs": 20,
+"machines": 10,
+"lb": 1450,
+"ub": 1474,
+"bounds_from": "jsplib-2014",
+"sha256": "7d1f692a8064c003c467fdae8a3d639b67131a6248a8531364bc931131f8cad2"
+},
+{
+"name": "swv05",
+"jobs": 20,
+"machines": 10,
+"lb": 1424,
+"ub": 1424,
+"bounds_from": "jsplib-2014",
+"sha256": "cfff5e75cf60d44b56ef1f3dc9eea285a1868a0ffe74df1ec9767fee4e67317f"
+},
+{
+"name": "swv06",
+"jobs": 20,
+"machines": 15,
+"lb": 1591,
+"ub": 1678,
+"bounds_from": "jsplib-2014",
+"sha256": "426632cea44c5c713980ffe69d230555c2fa96be23d23506494fd9d718c7de00"
+},
+{
+"name": "swv07",
+"jobs": 20,
+"machines": 15,
+"lb": 1446,
+"ub": 1600,
+"bounds_from": "jsplib-2014",
+"sha256": "a7470fbad9d56cd17f28783189b122acfaf5a1882177f4583424d81c8e7588c1"
+},
+{
+"name": "swv08",
+"jobs": 20,
+"machines": 15,
+"lb": 1640,
+"ub": 1763,
+"bounds_from": "jsplib-2014",
+"sha256": "cde50387ad947ec6f14b39ef0b28d9a339318197fba2eaf7a946318ce8ab9636"
+},
+{
+"name": "swv09",
+"jobs": 20,
+"machines": 15,
+"lb": 1604,
+"ub": 1661,
+"bounds_from": "jsplib-2014",
+"sha256": "95ff3a8a119a29947aaa6d0920d3b6452fa5a286473c7cd1201d6d65660e9073"
+},
+{
+"name": "swv10",
+"jobs": 20,
+"machines": 15,
+"lb": 1631,
+"ub": 1767,
+"bounds_from": "jsplib-2014",
+"sha256": "37580b927a47f2bf13b6bcf350ab4746148082b5de91b4fbe344d6ed9e07e25a"
+},
+{
+"name": "swv11",
+"jobs": 50,
+"machines": 10,
+"lb": 2983,
+"ub": 2991,
+"bounds_from": "jsplib-2014",
+"sha256": "65c67c897d7c17e5c41ec4ec9e14689cab6e465a35c1fd88af2e934a56f1bdbf"
+},
+{
+"name": "swv12",
+"jobs": 50,
+"machines": 10,
+"lb": 2972,
+"ub": 3003,
+"bounds_from": "jsplib-2014",
+"sha256": "4d80990e70e678b8fd7d3784546e4a4666c9265a0911dfbfc0dd977b768c2581"
+},
+{
+"name": "swv13",
+"jobs": 50,
+"machines": 10,
+"lb": 3104,
+"ub": 3104,
+"bounds_from": "jsplib-2014",
+"sha256": "1c5930e1c09c139d3b9d7315e02c7d9c0cc9642a727a3d8a6547a816fc4eea7f"
+},
+{
+"name": "swv14",
+"jobs": 50,
+"machines": 10,
+"lb": 2968,
+"ub": 2968,
+"bounds_from": "jsplib-2014",
+"sha256": "c8a4244770ccb4e452c45fde675866a38ff774e6881349249c77d45e57531d1c"
+},
+{
+"name": "swv15",
+"jobs": 50,
+"machines": 10,
+"lb": 2885,
+"ub": 2904,
+"bounds_from": "jsplib-2014",
+"sha256": "187911d174712ea9ce066916fa25bf3e8e2c7ab68e47065f6ebd29a8faa6a098"
+},
+{
+"name": "swv16",
+"jobs": 50,
+"machines": 10,
+"lb": 2924,
+"ub": 2924,
+"bounds_from": "jsplib-2014",
+"sha256": "fa861824dcb6c80f74aab5480ca042e03d19d58ea8580e3afe906898a3a5c320"
+},
+{
+"name": "swv17",
+"jobs": 50,
+"machines": 10,
+"lb": 2794,
+"ub": 2794,
+"bounds_from": "jsplib-2014",
+"sha256": "205baa7ee30233a2b41247825b711040e4e964515a390b608d389a191e787158"
+},
+{
+"name": "swv18",
+"jobs": 50,
+"machines": 10,
+"lb": 2852,
+"ub": 2852,
+"bounds_from": "jsplib-2014",
+"sha256": "3ccd73eee52f138d981445bfd3b00cf1a8704e87650f5ac3ea7cc5999add7007"
+},
+{
+"name": "swv19",
+"jobs": 50,
+"machines": 10,
+"lb": 2843,
+"ub": 2843,
+"bounds_from": "jsplib-2014",
+"sha256": "42e2b4eba0df436225bff8a9a5439e66cc1830ae230f5bdc1d39a0eec7c03e4c"
+},
+{
+"name": "swv20",
+"jobs": 50,
+"machines": 10,
+"lb": 2823,
+"ub": 2823,
+"bounds_from": "jsplib-2014",
+"sha256": "fc1ce74f799793856c9c8d6aa9634997d2e59de7e28a80a7b5b0332211c8492c"
+},
+{
+"name": "yn1",
+"jobs": 20,
+"machines": 20,
+"lb": 826,
+"ub": 885,
+"bounds_from": "jsplib-2014",
+"sha256": "425ea308aa084d01a8e3d9fea62ca4fdb002c3a05ec963c6b4ee06212ad2dc1a"
+},
+{
+"name": "yn2",
+"jobs": 20,
+"machines": 20,
+"lb": 861,
+"ub": 909,
+"bounds_from": "jsplib-2014",
+"sha256": "275ab62557e37c0537255f832818967675857c827c9ae0f15480bc49325e46ce"
+},
+{
+"name": "yn3",
+"jobs": 20,
+"machines": 20,
+"lb": 827,
+"ub": 892,
+"bounds_from": "jsplib-2014",
+"sha256": "428e7bb652137fdbf098571891a270e5e33b632f0085d998ac2faf5e05f10891"
+},
+{
+"name": "yn4",
+"jobs": 20,
+"machines": 20,
+"lb": 918,
+"ub": 968,
+"bounds_from": "jsplib-2014",
+"sha256": "050c9cae00aa9463a09f08b8a73247013a82ca36200af2e8c57fbc349321f903"
+},
+{
+"name": "ta01",
+"jobs": 15,
+"machines": 15,
+"lb": 1231,
+"ub": 1231,
+"bounds_from": "taillard-2013",
+"sha256": "eb6efca2f3b22f29609abbbc15acc3ec33cac91eb2b75097aad343fc6930623d"
+},
+{
+"name": "ta02",
+"jobs": 15,
+"machines": 15,
+"lb": 1244,
+"ub": 1244,
+"bounds_from": "taillard-2013",
+"sha256": "fbaa2020bd8e67526dbdc46670fac4a77bf8d183a4dc61b45759a0c61fdd90bc"
+},
+{
+"name": "ta03",
+"jobs": 15,
+"machines": 15,
+"lb": 1218,
+"ub": 1218,
+"bounds_from": "taillard-2013",
+"sha256": "c78693f564896fe33485c4f71bc16ad768dc3dfa738e5e62c35bb1ab4c42e131"
+},
+{
+"name": "ta04",
+"jobs": 15,
+"machines": 15,
+"lb": 1175,
+"ub": 1175,
+"bounds_from": "taillard-2013",
+"sha256": "222e4f080ebaa120f1279b2b434e3afe70a2eb92d13747fbc115e39b702207b3"
+},
+{
+"name": "ta05",
+"jobs": 15,
+"machines": 15,
+"lb": 1224,
+"ub": 1224,
+"bounds_from": "taillard-2013",
+"sha256": "d816516c19ede6ba15db25e44ef160f2fdb964f078ffda92a5a2f25ca6f456fb"
+},
+{
+"name": "ta06",
+"jobs": 15,
+"machines": 15,
+"lb": 1238,
+"ub": 1238,
+"bounds_from": "taillard-2013",
+"sha256": "616bd9ee51e375fe39dbf8c33bc5896a4c2750a7e439b523c632e452ef263447"
+},
+{
+"name": "ta07",
+"jobs": 15,
+"machines": 15,
+"lb": 1227,
+"ub": 1227,
+"bounds_from": "taillard-2013",
+"sha256": "ade2f5698540eec124b3a230f711167d01ac6ab0f2995f1a625b27c10c2d906f"
+},
+{
+"name": "ta08",
+"jobs": 15,
+"machines": 15,
+"lb": 1217,
+"ub": 1217,
+"bounds_from": "taillard-2013",
+"sha256": "96ffe26579f0eb865ac3da96ad67c4083f1df6434d07961514324d6e57c74e19"
+},
+{
+"name": "ta09",
+"jobs": 15,
+"machines": 15,
+"lb": 1274,
+"ub": 1274,
+"bounds_from": "taillard-2013",
+"sha256": "8a25ea98bb24ac37f350df332ce6188c84f22f3ffe2993d64f86371c44211ebc"
+},
+{
+"name": "ta10",
+"jobs": 15,
+"machines": 15,
+"lb": 1241,
+"ub": 1241,
+"bounds_from": "taillard-2013",
+"sha256": "f720a68f44474a77c6b71122bcd07fc2fc2a0bb4a87a74f5bf569b3a2e61cd96"
+},
+{
+"name": "ta11",
+"jobs": 20,
+"machines": 15,
+"lb": 1323,
+"ub": 1357,
+"bounds_from": "taillard-2013",
+"sha256": "1e55a9039437d95715a7f7d0f419585732e6a0fbc707bbdf3e5a554e30357072"
+},
+{
+"name": "ta12",
+"jobs": 20,
+"machines": 15,
+"lb": 1351,
+"ub": 1367,
+"bounds_from": "taillard-2013",
+"sha256": "fda8719335ca2d1374400a4934ab2410f59d8ac1db651421d793ad3eba70f9f7"
+},
+{
+"name": "ta13",
+"jobs": 20,
+"machines": 15,
+"lb": 1282,
+"ub": 1342,
+"bounds_from": "taillard-2013",
+"sha256": "28495d17354a1c4c093b78dc9d2097ca8feed70caea2f47c02516b76c8799351"
+},
+{
+"name": "ta14",
+"jobs": 20,
+"machines": 15,
+"lb": 1345,
+"ub": 1345,
+"bounds_from": "taillard-2013",
+"sha256": "f294ea711d1332ef332c116d359c9e33c362bb9bf445256b4376d4a4edc7cb81"
+},
+{
+"name": "ta15",
+"jobs": 20,
+"machines": 15,
+"lb": 1304,
+"ub": 1339,
+"bounds_from": "taillard-2013",
+"sha256": "c9043e956dadef3dacf1af7abdd5d359e3f18e5831c73cffb542877a58e3b170"
+},
+{
+"name": "ta16",
+"jobs": 20,
+"machines": 15,
+"lb": 1304,
+"ub": 1360,
+"bounds_from": "taillard-2013",
+"sha256": "2593fabae1a8d6da82d3f39e30aac3f38d29dbf1d1871674a6bb128bd8fccaa1"
+},
+{
+"name": "ta17",
+"jobs": 20,
+"machines": 15,
+"lb": 1462,
+"ub": 1462,
+"bounds_from": "taillard-2013",
+"sha256": "51685600e9a157800d899d70bd95a41b2430e452272895559542d6fbd5adcf0e"
+},
+{
+"name": "ta18",
+"jobs": 20,
+"machines": 15,
+"lb": 1369,
+"ub": 1396,
+"bounds_from": "taillard-2013",
+"sha256": "3eb4ca89eb680fa852a9d98d0ced10489d1a37685d504e588864e350758429a6"
+},
+{
+"name": "ta19",
+"jobs": 20,
+"machines": 15,
+"lb": 1304,
+"ub": 1332,
+"bounds_from": "taillard-2013",
+"sha256": "60ffa166caca075f0ecb21be1ba0b9219091c78dc778322f0631cc24ec3461ec"
+},
+{
+"name": "ta20",
+"jobs": 20,
+"machines": 15,
+"lb": 1318,
+"ub": 1348,
+"bounds_from": "taillard-2013",
+"sha256": "01623ea01ed502de1cecbfef4fc51af421aa5b3726f3847edeec9d91a7de4a2e"
+},
+{
+"name": "ta21",
+"jobs": 20,
+"machines": 20,
+"lb": 1573,
+"ub": 1642,
+"bounds_from": "taillard-2013",
+"sha256": "7b3c36912f04636a01991787fd7cf29262fe2c3e46d2272cfc25e102677e6488"
+},
+{
+"name": "ta22",
+"jobs": 20,
+"machines": 20,
+"lb": 1542,
+"ub": 1600,
+"bounds_from": "taillard-2013",
+"sha256": "6790f54095b75a11c412a9be3f2dc3c84ab47aee1c9c900be5200ed0575610c2"
+},
+{
+"name": "ta23",
+"jobs": 20,
+"machines": 20,
+"lb": 1474,
+"ub": 1557,
+"bounds_from": "taillard-2013",
+"sha256": "5596949f7ee05e7b7c71ac5cfa2d56335b7a7d2f4a5ca57c11612c419db78063"
+},
+{
+"name": "ta24",
+"jobs": 20,
+"machines": 20,
+"lb": 1606,
+"ub": 1644,
+"bounds_from": "taillard-2013",
+"sha256": "8836e4edf0fe0cbb357b2de318af3a02eb75c5a5d9a14bd62938689935b7b3c2"
+},
+{
+"name": "ta25",
+"jobs": 20,
+"machines": 20,
+"lb": 1518,
+"ub": 1595,
+"bounds_from": "taillard-2013",
+"sha256": "12ecc99e2c7bf40b3dc255b15d006aa9811b8b1a8869be597575ada66767a588"
+},
+{
+"name": "ta26",
+"jobs": 20,
+"machines": 20,
+"lb": 1558,
+"ub": 1643,
+"bounds_from": "taillard-2013",
+"sha256": "9e829603d5a78368539b7a8563bd2c09b8f592331c432fd3f8d443286c06886e"
+},
+{
+"name": "ta27",
+"jobs": 20,
+"machines": 20,
+"lb": 1617,
+"ub": 1680,
+"bounds_from": "taillard-2013",
+"sha256": "b1288da71713d3ed32f446c30c73a5c841c99d47234fa409b783066633ba04cc"
+},
+{
+"name": "ta28",
+"jobs": 20,
+"machines": 20,
+"lb": 1591,
+"ub": 1603,
+"bounds_from": "taillard-2013",
+"sha256": "813a4fafd8d425199bd434f55ddc2f4662f1f16f2d2840aba664609e83b3e642"
+},
+{
+"name": "ta29",
+"jobs": 20,
+"machines": 20,
+"lb": 1525,
+"ub": 1625,
+"bounds_from": "taillard-2013",
+"sha256": "c026a17068a374e4b504517904b0e6109905f5dc7c6c648f3aa15ff3df73b1ad"
+},
+{
+"name": "ta30",
+"jobs": 20,
+"machines": 20,
+"lb": 1485,
+"ub": 1584,
+"bounds_from": "taillard-2013",
+"sha256": "b5ebe1120411a1fa6b562f25dc5a23418700cdbfe93d000149236e3d54d14fa6"
+},
+{
+"name": "ta31",
+"jobs": 30,
+"machines": 15,
+"lb": 1764,
+"ub": 1764,
+"bounds_from": "taillard-2013",
+"sha256": "5080c536668a2069096860a19e431ba2a07719f4f21ae0ad4f39effaea2eca65"
+},
+{
+"name": "ta32",
+"jobs": 30,
+"machines": 15,
+"lb": 1774,
+"ub": 1785,
+"bounds_from": "taillard-2013",
+"sha256": "5c4fdf2428cee41ea90cc06ba4bbd166227eec892d24019e945ad5002c0e3462"
+},
+{
+"name": "ta33",
+"jobs": 30,
+"machines": 15,
+"lb": 1778,
+"ub": 1791,
+"bounds_from": "taillard-2013",
+"sha256": "e2736ecb96ca80559ec94f7c9bbc724d6abf2a090e23c57dc284e20ee9e14f25"
+},
+{
+"name": "ta34",
+"jobs": 30,
+"machines": 15,
+"lb": 1828,
+"ub": 1829,
+"bounds_from": "taillard-2013",
+"sha256": "ed08be8ec884e4efd0452489d5f998652857f44f541cd24bfc2a4995dea14984"
+},
+{
+"name": "ta35",
+"jobs": 30,
+"machines": 15,
+"lb": 2007,
+"ub": 2007,
+"bounds_from": "taillard-2013",
+"sha256": "8552923d25b1755b1d449dcd4fabdaf3e86a6f872578a759861b6f5c5bedeec2"
+},
+{
+"name": "ta36",
+"jobs": 30,
+"machines": 15,
+"lb": 1819,
+"ub": 1819,
+"bounds_from": "taillard-2013",
+"sha256": "294bb611004ee131f1e0f69a4654da43410d200b574e5d5f672130d9165f1a4f"
+},
+{
+"name": "ta37",
+"jobs": 30,
+"machines": 15,
+"lb": 1771,
+"ub": 1771,
+"bounds_from": "taillard-2013",
+"sha256": "140ed6e2367a5c6fd33a80dd27f2abc4dc27093fa74a0f66955fc2576bea8a23"
+},
+{
+"name": "ta38",
+"jobs": 30,
+"machines": 15,
+"lb": 1673,
+"ub": 1673,
+"bounds_from": "taillard-2013",
+"sha256": "60883ce61bd1670fb03cafc2c5bfcbd044c61df69f0731219750022908bd901e"
+},
+{
+"name": "ta39",
+"jobs": 30,
+"machines": 15,
+"lb": 1795,
+"ub": 1795,
+"bounds_from": "taillard-2013",
+"sha256": "59d8138ee7a2b27cd9a52a04354d05ce713de8c01ada79290bb2dd8ac1cbe4df"
+},
+{
+"name": "ta40",
+"jobs": 30,
+"machines": 15,
+"lb": 1631,
+"ub": 1669,
+"bounds_from": "taillard-2013",
+"sha256": "1b71da0bbbab761121d3df73e4c8f7e91bc4c17f46dd9f3606109704e35b4986"
+},
+{
+"name": "ta41",
+"jobs": 30,
+"machines": 20,
+"lb": 1876,
+"ub": 2005,
+"bounds_from": "taillard-2013",
+"sha256": "b8491f6f3f598e387b995d4deecd672d659db38c9c8eae645560a616cd1657a0"
+},
+{
+"name": "ta42",
+"jobs": 30,
+"machines": 20,
+"lb": 1867,
+"ub": 1937,
+"bounds_from": "taillard-2013",
+"sha256": "3a57630ad165a449c4716ce6891bf3a1065bbe72f2d5720895a38a71cc618eb5"
+},
+{
+"name": "ta43",
+"jobs": 30,
+"machines": 20,
+"lb": 1809,
+"ub": 1848,
+"bounds_from": "taillard-2013",
+"sha256": "f9fa89d962b6031e9b9d165c08306d13f17d63abc02a2c8fa3d74199b8c8d2a1"
+},
+{
+"name": "ta44",
+"jobs": 30,
+"machines": 20,
+"lb": 1927,
+"ub": 1979,
+"bounds_from": "taillard-2013",
+"sha256": "8a29ebb48ca456835732f71f8e0d9e2b447b688937cec021b83d4144bb28fa99"
+},
+{
+"name": "ta45",
+"jobs": 30,
+"machines": 20,
+"lb": 1997,
+"ub": 2000,
+"bounds_from": "taillard-2013",
+"sha256": "2f7e9303f5cdf68b198eec511a5706c29bd08915048c60744f32f828a4a5362a"
+},
+{
+"name": "ta46",
+"jobs": 30,
+"machines": 20,
+"lb": 1940,
+"ub": 2004,
+"bounds_from": "taillard-2013",
+"sha256": "80d82ca8f08a1057291e40f72027822533e59ecc9440f428060b87961a11da9e"
+},
+{
+"name": "ta47",
+"jobs": 30,
+"machines": 20,
+"lb": 1789,
+"ub": 1894,
+"bounds_from": "taillard-2013",
+"sha256": "12109cde4dc79bc98cc1bdb504b4881ca383e41b0480113898c46383dac54922"
+},
+{
+"name": "ta48",
+"jobs": 30,
+"machines": 20,
+"lb": 1912,
+"ub": 1943,
+"bounds_from": "taillard-2013",
+"sha256": "1e18dcfbd542fa999a213fb0da21c8bc22f993d6a1e2ae4a253e355a31b00666"
+},
+{
+"name": "ta49",
+"jobs": 30,
+"machines": 20,
+"lb": 1915,
+"ub": 1961,
+"bounds_from": "taillard-2013",
+"sha256": "41532f7b04fe95dea6d7650f5dc7ff72752bc2f32a10050968bf496bbb1a1ebc"
+},
+{
+"name": "ta50",
+"jobs": 30,
+"machines": 20,
+"lb": 1807,
+"ub": 1924,
+"bounds_from": "taillard-2013",
+"sha256": "9cd52e689ae2305ede04b18c4f4d12b1e72360f1eb92e8260946ae3406a119f2"
+},
+{
+"name": "ta51",
+"jobs": 50,
+"machines": 15,
+"lb": 2760,
+"ub": 2760,
+"bounds_from": "taillard-2013",
+"sha256": "80be589030a44dbd2bd317e30478559a866394d34526b81d54d4bf62026e7c01"
+},
+{
+"name": "ta52",
+"jobs": 50,
+"machines": 15,
+"lb": 2756,
+"ub": 2756,
+"bounds_from": "taillard-2013",
+"sha256": "a4e3f57615a48de12f297005178efa6b61fefc6e27bd21541c2ac08019ebbd3e"
+},
+{
+"name": "ta53",
+"jobs": 50,
+"machines": 15,
+"lb": 2717,
+"ub": 2717,
+"bounds_from": "taillard-2013",
+"sha256": "b137905e15bf977eebf1c60500bc0ac679c958eb1631fe8c173714f0339a0aa5"
+},
+{
+"name": "ta54",
+"jobs": 50,
+"machines": 15,
+"lb": 2839,
+"ub": 2839,
+"bounds_from": "taillard-2013",
+"sha256": "d7723c9f983686089ece41c2a3ffa6790eb0fdbfb6c05d23d5d4dd573054eb45"
+},
+{
+"name": "ta55",
+"jobs": 50,
+"machines": 15,
+"lb": 2679,
+"ub": 2679,
+"bounds_from": "taillard-2013",
+"sha256": "c26cea1ac0aaa72f99f0da73e88f15f0bd6390f5a851d6f8dbd029e3cec349e5"
+},
+{
+"name": "ta56",
+"jobs": 50,
+"machines": 15,
+"lb": 2781,
+"ub": 2781,
+"bounds_from": "taillard-2013",
+"sha256": "04a8d9b0823b2f997a93277e8aab4ad2d54374d6a445609166aba40ea1b302a2"
+},
+{
+"name": "ta57",
+"jobs": 50,
+"machines": 15,
+"lb": 2943,
+"ub": 2943,
+"bounds_from": "taillard-2013",
+"sha256": "5eefc7c6b0c5b38e0591c8e71a73d1c56ffc5607f024ddae535852d6864dbcd4"
+},
+{
+"name": "ta58",
+"jobs": 50,
+"machines": 15,
+"lb": 2885,
+"ub": 2885,
+"bounds_from": "taillard-2013",
+"sha256": "ba9fcede7448afaff1078d4f9df8c970ceac23a2a375736e34a42c6cf15c8eee"
+},
+{
+"name": "ta59",
+"jobs": 50,
+"machines": 15,
+"lb": 2655,
+"ub": 2655,
+"bounds_from": "taillard-2013",
+"sha256": "778487a44de4ddf396be0b00d3b0108f9c9c3b2126ab6cfac1db6df5a7570c2d"
+},
+{
+"name": "ta60",
+"jobs": 50,
+"machines": 15,
+"lb": 2723,
+"ub": 2723,
+"bounds_from": "taillard-2013",
+"sha256": "b507b7aaa51496b99f8b8088b399dedfdd506855dd54cda40a3f7485c33d18cd"
+},
+{
+"name": "ta61",
+"jobs": 50,
+"machines": 20,
+"lb": 2868,
+"ub": 2868,
+"bounds_from": "taillard-2013",
+"sha256": "834465e271c5f4909436a37fa8572d61805be2780321b7f752110ebf364c182a"
+},
+{
+"name": "ta62",
+"jobs": 50,
+"machines": 20,
+"lb": 2869,
+"ub": 2869,
+"bounds_from": "taillard-2013",
+"sha256": "ae8d14978c6dd15bbad2d8fd4430ad8e7819d9969bec6467c365c32754d1c9de"
+},
+{
+"name": "ta63",
+"jobs": 50,
+"machines": 20,
+"lb": 2755,
+"ub": 2755,
+"bounds_from": "taillard-2013",
+"sha256": "c7ea364896db073a5a50eee474efdc554532e0c59545373122fcf0d89d8b03b9"
+},
+{
+"name": "ta64",
+"jobs": 50,
+"machines": 20,
+"lb": 2702,
+"ub": 2702,
+"bounds_from": "taillard-2013",
+"sha256": "6e61f9f50e422ee9a6dd2f6b348ef92966b7e07fa94f0c13e1dc6e66e1960180"
+},
+{
+"name": "ta65",
+"jobs": 50,
+"machines": 20,
+"lb": 2725,
+"ub": 2725,
+"bounds_from": "taillard-2013",
+"sha256": "5b879afbc3d7826ecf9699f9e3c5824b57024f4141fb88fbc29f6efb351e48e9"
+},
+{
+"name": "ta66",
+"jobs": 50,
+"machines": 20,
+"lb": 2845,
+"ub": 2845,
+"bounds_from": "taillard-2013",
+"sha256": "2fc49c4f86d46bd1c71463cb626288140d9a3c078e61d4b02fde7ef41d74b1d1"
+},
+{
+"name": "ta67",
+"jobs": 50,
+"machines": 20,
+"lb": 2825,
+"ub": 2825,
+"bounds_from": "taillard-2013",
+"sha256": "c6de835a32fbb19bc958aaca60ea95974a6ebd5a844d91b70f7e6804f43f3e73"
+},
+{
+"name": "ta68",
+"jobs": 50,
+"machines": 20,
+"lb": 2784,
+"ub": 2784,
+"bounds_from": "taillard-2013",
+"sha256": "ec5df67b694a43d67587dca26255223da328b14f40afcec582b9afdb8b55eac2"
+},
+{
+"name": "ta69",
+"jobs": 50,
+"machines": 20,
+"lb": 3071,
+"ub": 3071,
+"bounds_from": "taillard-2013",
+"sha256": "8b17542bfd3adbeb0a51cfd2dfd3b0f336ad987aa37f406db2fd4f943dd854b2"
+},
+{
+"name": "ta70",
+"jobs": 50,
+"machines": 20,
+"lb": 2995,
+"ub": 2995,
+"bounds_from": "taillard-2013",
+"sha256": "a3cc4138411812811d46d01ff125044171aa0ddf93b3566d5f3b1b04ac97be50"
+},
+{
+"name": "ta71",
+"jobs": 100,
+"machines": 20,
+"lb": 5464,
+"ub": 5464,
+"bounds_from": "taillard-2013",
+"sha256": "2df26386c3c4acb8729d99cb0fd3d9de59eb08c4966f8653ca310d0208418914"
+},
+{
+"name": "ta72",
+"jobs": 100,
+"machines": 20,
+"lb": 5181,
+"ub": 5181,
+"bounds_from": "taillard-2013",
+"sha256": "5f291f9d6c4da476b3fec04edfa44628b5ba689f87d8657581ebf9dd202d0cc0"
+},
+{
+"name": "ta73",
+"jobs": 100,
+"machines": 20,
+"lb": 5568,
+"ub": 5568,
+"bounds_from": "taillard-2013",
+"sha256": "8771e1d528795485b464ca4f947f57519f26f9b057136c9f4c20ba186f9fe369"
+},
+{
+"name": "ta74",
+"jobs": 100,
+"machines": 20,
+"lb": 5339,
+"ub": 5339,
+"bounds_from": "taillard-2013",
+"sha256": "1347bbf5a326f5b2f31d5817b0733826cf201431b8b77eb2ca164dd504c6c316"
+},
+{
+"name": "ta75",
+"jobs": 100,
+"machines": 20,
+"lb": 5392,
+"ub": 5392,
+"bounds_from": "taillard-2013",
+"sha256": "98162fb6f96201937933aeb82cedfc1eb2965ed05ff60d8c9a3d2407f2771ca7"
+},
+{
+"name": "ta76",
+"jobs": 100,
+"machines": 20,
+"lb": 5342,
+"ub": 5342,
+"bounds_from": "taillard-2013",
+"sha256": "687e8d2edc8523350d85f601b570d26ae3fac0fab9370c4dddcc31992cda893f"
+},
+{
+"name": "ta77",
+"jobs": 100,
+"machines": 20,
+"lb": 5436,
+"ub": 5436,
+"bounds_from": "taillard-2013",
+"sha256": "dc321a12c4f32e2a20edd7c65dce70c488afeb21d305f9f08c49475f72f27001"
+},
+{
+"name": "ta78",
+"jobs": 100,
+"machines": 20,
+"lb": 5394,
+"ub": 5394,
+"bounds_from": "taillard-2013",
+"sha256": "85b8c6492537a8ab5cb65d8581f9b058f7e4d24de3789e16b3a6196b393b3a39"
+},
+{
+"name": "ta79",
+"jobs": 100,
+"machines": 20,
+"lb": 5358,
+"ub": 5358,
+"bounds_from": "taillard-2013",
+"sha256": "54cba4b032262fd2219307f3982cff4868fb6fceb955b90550beb2f829f0199d"
+},
+{
+"name": "ta80",
+"jobs": 100,
+"machines": 20,
+"lb": 5183,
+"ub": 5183,
+"bounds_from": "taillard-2013",
+"sha256": "f7640874c73ef663a1af2e4dba09285c0bf9477d35468511940f7591a0d7a2c0"
+}
+]
+}

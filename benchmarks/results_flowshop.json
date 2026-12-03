@@ -1,0 +1,252 @@
+{
+ "machine": {
+  "python": "3.13.16",
+  "cpus": 2,
+  "processor": "x86_64"
+ },
+ "runs": {
+  "30": {
+   "groups": {
+    "20x5": {
+     "ig": 0.0,
+     "neh": 3.3,
+     "best_known_hit": 10,
+     "instances": 10
+    },
+    "20x10": {
+     "ig": 0.0,
+     "neh": 4.601,
+     "best_known_hit": 10,
+     "instances": 10
+    },
+    "20x20": {
+     "ig": 0.01,
+     "neh": 3.731,
+     "best_known_hit": 9,
+     "instances": 10
+    },
+    "50x5": {
+     "ig": 0.0,
+     "neh": 0.727,
+     "best_known_hit": 10,
+     "instances": 10
+    },
+    "50x10": {
+     "ig": 0.285,
+     "neh": 5.073,
+     "best_known_hit": 2,
+     "instances": 10
+    },
+    "50x20": {
+     "ig": 0.599,
+     "neh": 6.702,
+     "best_known_hit": 0,
+     "instances": 10
+    },
+    "100x5": {
+     "ig": 0.0,
+     "neh": 0.527,
+     "best_known_hit": 10,
+     "instances": 10
+    },
+    "100x10": {
+     "ig": 0.054,
+     "neh": 2.215,
+     "best_known_hit": 4,
+     "instances": 10
+    },
+    "100x20": {
+     "ig": 1.322,
+     "neh": 5.826,
+     "best_known_hit": 0,
+     "instances": 10
+    },
+    "200x10": {
+     "ig": 0.039,
+     "neh": 1.258,
+     "best_known_hit": 2,
+     "instances": 10
+    },
+    "200x20": {
+     "ig": 1.04,
+     "neh": 4.581,
+     "best_known_hit": 0,
+     "instances": 10
+    },
+    "500x20": {
+     "ig": 0.408,
+     "neh": 2.084,
+     "best_known_hit": 0,
+     "instances": 10
+    }
+   },
+   "instances": 120,
+   "ig_average": 0.313,
+   "neh_average": 3.385,
+   "invalid": 0,
+   "best_known_hit": 57,
+   "seconds_total": 3294.9
+  }
+ },
+ "published": {
+  "what": "Average relative percentage deviation (ARPD, %) from the best known makespan on Taillard's 120 flow shop instances, by size group (jobs x machines). Time limit for the iterated greedy: n x (m/2) x t milliseconds.",
+  "source": {
+   "title": "On insertion tie-breaking rules in heuristics for the permutation flowshop scheduling problem",
+   "authors": "Victor Fernandez-Viagas, Jose M. Framinan",
+   "journal": "Computers & Operations Research 45 (2014) 60-67",
+   "tables": "Table 1 (NEH), Tables 5-7 (iterated greedy, t = 30, 60, 90; IG_RSLS, columns TBFS and TBFF)",
+   "computer": "Intel Core i7-930 2.8 GHz, C#; IG results averaged over 5 runs",
+   "preprint": "https://core.ac.uk/download/322845068.pdf"
+  },
+  "bounds_note": "Measured against the best known values of 2013-2014; on 50x20, 100x20, 200x20 and 500x20 better solutions have been found since, so deviations against today's bounds are larger for the same schedules.",
+  "groups": [
+   "20x5",
+   "20x10",
+   "20x20",
+   "50x5",
+   "50x10",
+   "50x20",
+   "100x5",
+   "100x10",
+   "100x20",
+   "200x10",
+   "200x20",
+   "500x20"
+  ],
+  "methods": {
+   "NEH": {
+    "name": "NEH (Nawaz, Enscore & Ham 1983), original tie-breaking",
+    "t": null,
+    "arpd": [
+     3.3,
+     4.601,
+     3.731,
+     0.727,
+     5.073,
+     6.648,
+     0.527,
+     2.215,
+     5.345,
+     1.258,
+     4.408,
+     2.066
+    ],
+    "average": 3.325
+   },
+   "IG_RS_30": {
+    "name": "Iterated greedy of Ruiz & St\u00fctzle (2007)",
+    "t": 30,
+    "arpd": [
+     0.045,
+     0.055,
+     0.092,
+     0.007,
+     0.724,
+     1.199,
+     0.005,
+     0.274,
+     1.624,
+     0.317,
+     1.656,
+     0.767
+    ],
+    "average": 0.564
+   },
+   "IG_RS_60": {
+    "name": "Iterated greedy of Ruiz & St\u00fctzle (2007)",
+    "t": 60,
+    "arpd": [
+     0.024,
+     0.043,
+     0.067,
+     0.004,
+     0.529,
+     1.044,
+     0.008,
+     0.218,
+     1.423,
+     0.25,
+     1.407,
+     0.72
+    ],
+    "average": 0.478
+   },
+   "IG_RS_90": {
+    "name": "Iterated greedy of Ruiz & St\u00fctzle (2007)",
+    "t": 90,
+    "arpd": [
+     0.015,
+     0.035,
+     0.038,
+     0.0,
+     0.517,
+     0.918,
+     0.006,
+     0.213,
+     1.261,
+     0.169,
+     1.337,
+     0.674
+    ],
+    "average": 0.432
+   },
+   "IG_FF_30": {
+    "name": "Iterated greedy with the idle-time tie-breaking of Fernandez-Viagas & Framinan (2014)",
+    "t": 30,
+    "arpd": [
+     0.076,
+     0.104,
+     0.114,
+     0.017,
+     0.566,
+     1.134,
+     0.014,
+     0.226,
+     1.346,
+     0.155,
+     1.239,
+     0.542
+    ],
+    "average": 0.461
+   },
+   "IG_FF_60": {
+    "name": "Iterated greedy with the idle-time tie-breaking of Fernandez-Viagas & Framinan (2014)",
+    "t": 60,
+    "arpd": [
+     0.032,
+     0.059,
+     0.057,
+     0.007,
+     0.441,
+     1.048,
+     0.006,
+     0.149,
+     1.118,
+     0.093,
+     1.049,
+     0.453
+    ],
+    "average": 0.376
+   },
+   "IG_FF_90": {
+    "name": "Iterated greedy with the idle-time tie-breaking of Fernandez-Viagas & Framinan (2014)",
+    "t": 90,
+    "arpd": [
+     0.041,
+     0.024,
+     0.035,
+     0.004,
+     0.438,
+     0.858,
+     0.001,
+     0.169,
+     1.096,
+     0.078,
+     1.026,
+     0.428
+    ],
+    "average": 0.35
+   }
+  }
+ }
+}
