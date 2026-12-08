@@ -3,5 +3,6 @@
     "gitdoc.pushMode": "push",
     "gitdoc.enabled": true,
     "gitdoc.ai.enabled": true,
-    "gitdoc.ai.useEmojis": false
+    "gitdoc.ai.useEmojis": false,
+    "gitdoc.ai.customInstructions": "Write one short sentence in plain English. Start with an action verb and describe the specific change someone would see in the code or documentation."
 }
