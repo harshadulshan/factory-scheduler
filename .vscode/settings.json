@@ -1,0 +1,5 @@
+{
+    "gitdoc.autoPull": "onPush",
+    "gitdoc.pushMode": "push",
+    "gitdoc.enabled": true
+}
