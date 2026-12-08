@@ -1,5 +1,7 @@
 {
     "gitdoc.autoPull": "onPush",
     "gitdoc.pushMode": "push",
-    "gitdoc.enabled": true
+    "gitdoc.enabled": true,
+    "gitdoc.ai.enabled": true,
+    "gitdoc.ai.useEmojis": false
 }
