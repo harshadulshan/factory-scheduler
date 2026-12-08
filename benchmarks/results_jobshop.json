@@ -1,0 +1,63 @@
+{
+ "seconds_limit": 30.0,
+ "workers": 2,
+ "problems": 162,
+ "gap": 4.99,
+ "hit": 57,
+ "invalid": 0,
+ "families": {
+  "Fisher & Thompson (ft)": {
+   "problems": 3,
+   "gap": 0.0,
+   "hit": 3,
+   "invalid": 0,
+   "proved_optimal": 2
+  },
+  "Lawrence (la)": {
+   "problems": 40,
+   "gap": 0.15,
+   "hit": 35,
+   "invalid": 0,
+   "proved_optimal": 33
+  },
+  "Adams, Balas & Zawack (abz)": {
+   "problems": 5,
+   "gap": 1.85,
+   "hit": 2,
+   "invalid": 0,
+   "proved_optimal": 2
+  },
+  "Applegate & Cook (orb)": {
+   "problems": 10,
+   "gap": 0.03,
+   "hit": 9,
+   "invalid": 0,
+   "proved_optimal": 7
+  },
+  "Storer, Wu & Vaccari (swv)": {
+   "problems": 20,
+   "gap": 4.55,
+   "hit": 3,
+   "invalid": 0,
+   "proved_optimal": 3
+  },
+  "Yamada & Nakano (yn)": {
+   "problems": 4,
+   "gap": 4.35,
+   "hit": 0,
+   "invalid": 0,
+   "proved_optimal": 0
+  },
+  "Taillard (ta)": {
+   "problems": 80,
+   "gap": 8.55,
+   "hit": 5,
+   "invalid": 0,
+   "proved_optimal": 0
+  }
+ },
+ "machine": {
+  "python": "3.13.16",
+  "cpus": 2
+ }
+}
